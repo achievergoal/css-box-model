@@ -1,0 +1,21 @@
+div{
+    height: 200px;
+    width: 200px;
+}
+p{
+    margin: 0px;
+}
+#one{
+background-color: red;
+padding: 30px;
+border: 10px solid black;
+}
+#second {
+    background-color: gold;
+    border: solid black;
+    border-width: 20px 10px;
+    margin-left: 260px;
+}
+#third{
+    background-color: blue;
+}
